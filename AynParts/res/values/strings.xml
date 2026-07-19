@@ -21,6 +21,7 @@
 
     <!-- Gamepad trigger mode entries -->
     <string name="trigger_mode_analog">Analog</string>
+    <string name="trigger_mode_both">Both</string>
     <string name="trigger_mode_digital">Digital</string>
 
     <!-- Gamepad mappable entries -->
