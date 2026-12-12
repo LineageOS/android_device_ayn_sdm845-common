@@ -28,6 +28,11 @@ class AynSettingsFragment :
             findPreference<PreferenceCategory>(KEY_GAMEPAD_LIGHTS_CATEGORY)?.let {
                 preferenceScreen.removePreference(it)
             }
+        } else if (LightUtils.isMono) {
+            findPreference<Preference>(KEY_GAMEPAD_RGB_LIGHTS)?.apply {
+                setTitle(R.string.gamepad_lights_lighting_title)
+                setSummary(R.string.gamepad_lights_lighting_summary)
+            }
         }
     }
 
@@ -37,6 +42,7 @@ class AynSettingsFragment :
 
     companion object {
         private const val KEY_GAMEPAD_LIGHTS_CATEGORY = "gamepad_lights_category"
+        private const val KEY_GAMEPAD_RGB_LIGHTS = "gamepad_rgb_lights"
         private const val KEY_GAMEPAD_TRIGGER_CALIBRATION = "gamepad_trigger_calibration"
     }
 }
