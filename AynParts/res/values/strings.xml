@@ -32,6 +32,8 @@
     <string name="gamepad_lights_category_title">Lights</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB lighting</string>
     <string name="gamepad_lights_rgb_lighting_summary">Customize the RGB lighting</string>
+    <string name="gamepad_lights_lighting_title">Lighting</string>
+    <string name="gamepad_lights_lighting_summary">Turn the lights on and off</string>
 
     <!-- Gamepad layout entries -->
     <string name="layout_xbox" translatable="false">Xbox</string>
@@ -125,6 +127,7 @@
 
     <!-- Lights -->
     <string name="lights_rgb_lighting_enable_summary">Use RGB lighting</string>
+    <string name="lights_lighting_enable_summary">Use lighting</string>
     <string name="lights_rgb_mode_category_title">Mode</string>
     <string name="lights_rgb_mode_global">Global</string>
     <string name="lights_rgb_mode_per_side">Per-side</string>

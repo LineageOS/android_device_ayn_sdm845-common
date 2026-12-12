@@ -11,6 +11,7 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceManager
 import androidx.preference.PreferenceScreen
+import androidx.preference.SwitchPreferenceCompat
 import com.android.settingslib.widget.MainSwitchPreference
 import org.lineageos.settings.ayn.R
 import org.lineageos.settings.ayn.preferences.RGBPreference
@@ -33,7 +34,33 @@ class RGBLightingController(private val preferenceScreen: PreferenceScreen) :
 
     init {
         setupListeners()
-        updatePreferencesVisibility()
+        if (LightUtils.isMono) {
+            setupMono()
+        } else {
+            updatePreferencesVisibility()
+        }
+    }
+
+    /* Mono lights have no colors and modes, only a switch for every light */
+    private fun setupMono() {
+        preferenceScreen.findPreference<MainSwitchPreference>("rgb_lighting_enable")?.title =
+            context.getString(R.string.lights_lighting_enable_summary)
+        toggleCategoryVisibility(modeCategory, false)
+
+        LightUtils.monoNodes.forEach { node ->
+            val category = if (node.startsWith("left")) leftCategory else rightCategory
+            category?.addPreference(
+                SwitchPreferenceCompat(context).apply {
+                    key = monoKey(node)
+                    setTitle(
+                        if (node.endsWith(":strip")) R.string.lights_rgb_strip_title
+                        else R.string.lights_rgb_stick_title
+                    )
+                    setDefaultValue(true)
+                    onPreferenceChangeListener = this@RGBLightingController
+                }
+            )
+        }
     }
 
     private fun setupListeners() {
@@ -45,6 +72,13 @@ class RGBLightingController(private val preferenceScreen: PreferenceScreen) :
     }
 
     override fun onPreferenceChange(preference: Preference, newValue: Any?): Boolean {
+        LightUtils.monoNodes
+            .firstOrNull { monoKey(it) == preference.key }
+            ?.let {
+                LightUtils.applyMono(it, newValue as Boolean)
+                return true
+            }
+
         when (preference.key) {
             "rgb_lighting_enable" -> {
                 val enabled = newValue as Boolean
@@ -151,6 +185,15 @@ class RGBLightingController(private val preferenceScreen: PreferenceScreen) :
     private fun getNodeForKey(key: String): String? = nodes.getOrNull(keys.indexOf(key))
 
     companion object {
+        private fun monoKey(node: String) = node.replace(':', '_') + "_on"
+
+        private fun restoreMono(context: Context) {
+            val sharedPrefs = PreferenceManager.getDefaultSharedPreferences(context)
+            LightUtils.monoNodes.forEach {
+                LightUtils.applyMono(it, sharedPrefs.getBoolean(monoKey(it), true))
+            }
+        }
+
         private fun applyPreference(context: Context, prefKey: String) {
             val sharedPrefs = PreferenceManager.getDefaultSharedPreferences(context)
             val keys = context.resources.getStringArray(R.array.rgb_preference_keys)
@@ -173,6 +216,11 @@ class RGBLightingController(private val preferenceScreen: PreferenceScreen) :
         fun restoreActiveMode(context: Context) {
             val sharedPrefs = PreferenceManager.getDefaultSharedPreferences(context)
             if (!sharedPrefs.getBoolean("rgb_lighting_enable", false)) return
+
+            if (LightUtils.isMono) {
+                restoreMono(context)
+                return
+            }
 
             when (sharedPrefs.getString("rgb_mode", "global")) {
                 "global" -> applyPreference(context, "global_lighting")
