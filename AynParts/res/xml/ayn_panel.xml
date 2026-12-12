@@ -9,10 +9,10 @@
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
     android:title="@string/ayn_panel_title">
 
-    <!-- Gamepad buttons category -->
+    <!-- Gamepad controls category -->
     <PreferenceCategory
-        android:key="gamepad_buttons_category"
-        android:title="@string/gamepad_buttons_category_title">
+        android:key="gamepad_controls_category"
+        android:title="@string/gamepad_controls_category_title">
 
         <!-- Gamepad layout preference -->
         <org.lineageos.settings.ayn.preferences.NodeListPreference
@@ -32,12 +32,22 @@
             app:node="/sys/class/moorechip-joystick/joystick/triggers"
             app:useSimpleSummaryProvider="true" />
 
+        <!-- Gamepad digital trigger threshold preference -->
+        <org.lineageos.settings.ayn.preferences.NodeListPreference
+            android:key="gamepad_digital_trigger_threshold"
+            android:title="@string/gamepad_digital_trigger_threshold_title"
+            android:entries="@array/gamepad_digital_trigger_threshold_entries"
+            android:entryValues="@array/gamepad_digital_trigger_threshold_values"
+            app:node="/sys/class/moorechip-joystick/joystick/digital_trigger_threshold"
+            app:useSimpleSummaryProvider="true" />
+
         <!-- Gamepad mappable 0 preference -->
         <org.lineageos.settings.ayn.preferences.NodeListPreference
             android:key="gamepad_mappable_0"
             android:title="@string/gamepad_mappable_0_title"
             android:entries="@array/gamepad_mappable_entries"
             android:entryValues="@array/gamepad_mappable_values"
+            android:defaultValue="c"
             app:node="/sys/class/moorechip-joystick/joystick/m0_function"
             app:useSimpleSummaryProvider="true" />
 
@@ -47,37 +57,70 @@
             android:title="@string/gamepad_mappable_1_title"
             android:entries="@array/gamepad_mappable_entries"
             android:entryValues="@array/gamepad_mappable_values"
+            android:defaultValue="z"
             app:node="/sys/class/moorechip-joystick/joystick/m1_function"
             app:useSimpleSummaryProvider="true" />
+
+        <!-- Gamepad ignore mask preference -->
+        <org.lineageos.settings.ayn.preferences.NodeListPreference
+            android:key="gamepad_ignore_mask"
+            android:title="@string/gamepad_ignore_mask_title"
+            android:entries="@array/gamepad_ignore_mask_entries"
+            android:entryValues="@array/gamepad_ignore_mask_values"
+            app:node="/sys/class/moorechip-joystick/joystick/ignore_mask"
+            app:useSimpleSummaryProvider="true" />
+
+        <!-- Gamepad display focus preference -->
+        <org.lineageos.settings.ayn.preferences.DisplayFocusListPreference
+            android:key="gamepad_display_focus"
+            android:title="@string/gamepad_display_focus_title"
+            android:entries="@array/gamepad_display_focus_entries"
+            android:entryValues="@array/gamepad_display_focus_values"
+            android:defaultValue="free"
+            app:useSimpleSummaryProvider="true" />
+
     </PreferenceCategory>
 
-    <!-- Gamepad lighting category -->
+    <!-- Gamepad calibration category -->
     <PreferenceCategory
-        android:key="lighting_category"
-        android:title="@string/lighting_category_title">
+        android:key="gamepad_calibration_category"
+        android:title="@string/gamepad_calibration_category_title">
 
-        <!-- LED lights preference -->
+        <!-- Gamepad joystick calibration preference -->
         <Preference
-            android:key="led_lights"
-            android:title="@string/led_lights_title"
-            android:summary="@string/led_lights_summary" >
+            android:key="gamepad_joystick_calibration"
+            android:title="@string/gamepad_joystick_calibration_title"
+            android:summary="@string/gamepad_joystick_calibration_summary" >
             <intent android:targetPackage="org.lineageos.settings.ayn"
-                    android:targetClass="org.lineageos.settings.ayn.led.LedSettingsActivity" />
+                    android:targetClass="org.lineageos.settings.ayn.calibration.CalibrationActivity">
+                <extra android:name="mode" android:value="joysticks" />
+            </intent>
+        </Preference>
+
+        <!-- Gamepad trigger calibration preference -->
+        <Preference
+            android:key="gamepad_trigger_calibration"
+            android:title="@string/gamepad_trigger_calibration_title"
+            android:summary="@string/gamepad_trigger_calibration_summary" >
+            <intent android:targetPackage="org.lineageos.settings.ayn"
+                    android:targetClass="org.lineageos.settings.ayn.calibration.CalibrationActivity">
+                <extra android:name="mode" android:value="triggers" />
+            </intent>
         </Preference>
     </PreferenceCategory>
 
-    <!-- Gamepad joystick category -->
+    <!-- Gamepad lights category -->
     <PreferenceCategory
-        android:key="joystick_category"
-        android:title="@string/joystick_category_title">
+        android:key="gamepad_lights_category"
+        android:title="@string/gamepad_lights_category_title">
 
-        <!-- Joystick calibration preference  -->
+        <!-- Gamepad RGB lighting preference  -->
         <Preference
-            android:key="joystick_calibration"
-            android:title="@string/joystick_calibration_title"
-            android:summary="@string/joystick_calibration_summary" >
+            android:key="gamepad_rgb_lights"
+            android:title="@string/gamepad_lights_rgb_lighting_title"
+            android:summary="@string/gamepad_lights_rgb_lighting_summary" >
             <intent android:targetPackage="org.lineageos.settings.ayn"
-                    android:targetClass="org.lineageos.settings.ayn.joystick.CalibrationActivity" />
+                    android:targetClass="org.lineageos.settings.ayn.lights.RGBLightingSettingsActivity" />
         </Preference>
     </PreferenceCategory>
 </PreferenceScreen>

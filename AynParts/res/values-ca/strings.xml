@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="ayn_panel_title">Comandament de joc</string>
+    <string name="ayn_panel_summary">Controls, calibració</string>
+    <string name="gamepad_controls_category_title">Controls</string>
+    <string name="gamepad_layout_title">Disposició</string>
+    <string name="gamepad_trigger_mode_title">Mode d\'activació</string>
+    <string name="gamepad_digital_trigger_threshold_title">Llindar de l\'activador digital</string>
+    <string name="gamepad_ignore_mask_title">Ignora l\'entrada</string>
+    <string name="gamepad_display_focus_title">Focus de la pantalla</string>
+    <string name="gamepad_remapping_title">Reassignació</string>
+    <string name="gamepad_remapping_summary">Personalitzeu les accions dels botons</string>
+    <string name="gamepad_calibration_category_title">Calibració</string>
+    <string name="gamepad_joystick_calibration_title">Palanques de control</string>
+    <string name="gamepad_joystick_calibration_summary">Calibra les palanques de control analògiques</string>
+    <string name="gamepad_lights_category_title">Llums</string>
+    <string name="gamepad_lights_rgb_lighting_title">Il·luminació RGB</string>
+    <string name="gamepad_lights_rgb_lighting_summary">Personalitzeu la il·luminació RGB</string>
+    <string name="trigger_mode_both">Ambdós</string>
+    <string name="trigger_mode_analog">Analògic</string>
+    <string name="trigger_mode_digital">Digital</string>
+    <string name="digital_trigger_threshold_half_press">Mig premut</string>
+    <string name="digital_trigger_threshold_quarter_press">Un quart premut</string>
+    <string name="digital_trigger_threshold_three_quarters_press">Tres quarts premuts</string>
+    <string name="digital_trigger_threshold_full_press">Completament premut</string>
+    <string name="mappable_none">Cap</string>
+    <string name="mappable_assist">Assistent</string>
+    <string name="mappable_app_switch">Canvi d\'aplicació</string>
+    <string name="mappable_dnd">No molesteu</string>
+    <string name="mappable_brightness_down">Baixa la lluminositat</string>
+    <string name="mappable_brightness_up">Augmenta la lluminositat</string>
+    <string name="mappable_volume_down">Abaixa el volum</string>
+    <string name="mappable_volume_up">Apuja el volum</string>
+    <string name="mappable_screenshot">Captura de pantalla</string>
+    <string name="mappable_power">Encén</string>
+    <string name="ignore_mask_none">Cap</string>
+    <string name="ignore_mask_all">Tots</string>
+    <string name="ignore_mask_buttons">Botons</string>
+    <string name="ignore_mask_triggers">Activadors</string>
+    <string name="ignore_mask_sticks">Palanques de control</string>
+    <string name="ignore_mask_triggers_sticks">Activadors i palanques de control</string>
+    <string name="gamepad_display_focus_free">Lliure</string>
+    <string name="gamepad_display_focus_primary">Primari</string>
+    <string name="gamepad_display_focus_secondary">Secundari</string>
+    <string name="calibration_title">Calibració de palanca de control</string>
+    <string name="calibration_intro_description">Aquest assistent calibrarà les palanques de control analògiques:\n\n1. Centre: deixeu les dues palanques de control relaxades\n2–3. Abast: gireu cada palanca de control en cercles complets\n4–5. Zona morta: estireu i deixeu anar cada palanca de control diverses vegades\n\nCada pas avança un cop s\'han recollit prou dades.</string>
+    <string name="calibration_start">Inicia</string>
+    <string name="calibration_cancel">Cancel·la</string>
+    <string name="calibration_phase_center_title">Pas 1: centre</string>
+    <string name="calibration_phase_center_desc">Deixeu les dues palanques de control centrades i relaxades. El següent apareixerà quan les lectures siguin estables.</string>
+    <string name="calibration_phase_range_left_title">Pas 2: abast de la palanca de control esquerra</string>
+    <string name="calibration_phase_range_left_desc">Gireu lentament la palanca de control esquerre en cercles complets, arribant a tots els extrems. El següent pas apareixerà quan es detecti prou abast.</string>
+    <string name="calibration_phase_range_right_title">Pas 3: abast de la palanca de control dreta</string>
+    <string name="calibration_phase_range_right_desc">Gireu lentament la palanca de control dreta en cercles complets, arribant a tots els extrems. El següent pas apareixerà un cop es detecti prou abast.</string>
+    <string name="calibration_phase_deadzone_left_title">Pas 4: zona morta de la palanca de control esquerra</string>
+    <string name="calibration_phase_deadzone_left_desc">Estira la palanca de control esquerra cap a la vora i deixeu-lo anar. Repetiu almenys 3 vegades des de diferents direccions. El següent pas apareixerà un cop s\'hagin recollit prou dades d\'assentament.</string>
+    <string name="calibration_phase_deadzone_right_title">Pas 5: zona morta de la palanca de control dreta</string>
+    <string name="calibration_phase_deadzone_right_desc">Estira la palanca de control dreta cap a la vora i deixeu-lo anar. Repetiu almenys 3 vegades des de diferents direccions. El següent pas apareixerà un cop s\'hagin recollit prou dades d\'assentament.</string>
+    <string name="calibration_next">Següent</string>
+    <string name="calibration_accept">Accepta</string>
+    <string name="calibration_retry">Reintenta</string>
+    <string name="calibration_test_title">Prova de calibració</string>
+    <string name="calibration_test_desc">Compareu l\'abans i el després. Les palanques de control calibrades han de centrar-se correctament i arribar a totes les vores.</string>
+    <string name="calibration_test_before">Abans (sense calibrar)</string>
+    <string name="calibration_test_after">Després (calibrat)</string>
+    <string name="lights_rgb_lighting_enable_summary">Utilitza la il·luminació RGB</string>
+    <string name="lights_rgb_mode_category_title">Mode</string>
+    <string name="lights_rgb_mode_global">Global</string>
+    <string name="lights_rgb_mode_per_side">Per costat</string>
+    <string name="lights_rgb_mode_per_led">Per LED</string>
+    <string name="lights_rgb_left_category_title">Esquerra</string>
+    <string name="lights_rgb_right_category_title">Dreta</string>
+    <string name="lights_rgb_strip_title">Franja</string>
+    <string name="lights_rgb_stick_title">Palanca de control</string>
+    <string name="lights_rgb_stick_led_title">Palanca de control LED %d</string>
+    <string name="builtin_controller">Controlador integrat</string>
+</resources>

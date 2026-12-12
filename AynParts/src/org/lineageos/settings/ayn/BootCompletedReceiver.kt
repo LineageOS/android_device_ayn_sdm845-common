@@ -9,9 +9,11 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import androidx.preference.PreferenceManager
-
-import org.lineageos.settings.ayn.led.LedPersistence
-import org.lineageos.settings.ayn.joystick.CalibrationPersistence
+import org.lineageos.settings.ayn.calibration.CalibrationPersistence
+import org.lineageos.settings.ayn.lights.RGBLightingController
+import org.lineageos.settings.ayn.preferences.DisplayFocusListPreference
+import org.lineageos.settings.ayn.utils.DisplayUtils
+import org.lineageos.settings.ayn.utils.LightUtils
 import org.lineageos.settings.ayn.utils.NodeUtils
 
 class BootCompletedReceiver : BroadcastReceiver() {
@@ -32,11 +34,18 @@ class BootCompletedReceiver : BroadcastReceiver() {
             }
         }
 
+        // Restore display focus
+        if (DisplayUtils.isDualScreen(context)) {
+            DisplayFocusListPreference.restoreOnBoot(context)
+        }
+
         // Restore joystick calibration
         CalibrationPersistence.restoreOnBoot(context)
 
-        // Restore LED lighting
-        LedPersistence.restoreOnBoot(context)
+        // Restore rgb lighting
+        if (LightUtils.supportsRGB) {
+            RGBLightingController.restoreOnBoot(context)
+        }
     }
 
     companion object {

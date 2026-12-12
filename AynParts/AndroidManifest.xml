@@ -11,10 +11,23 @@
 
     <application
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/device_settings_app_name"
-        android:theme="@style/Theme.SubSettingsBase.Expressive"
+        android:label="@string/aynparts_app_name"
+        android:theme="@style/Theme.AynParts"
         android:defaultToDeviceProtectedStorage="true"
         android:directBootAware="true">
+
+        <!-- ConfigPanelSearchIndexablesProvider -->
+        <provider
+            android:name=".ConfigPanelSearchIndexablesProvider"
+            android:authorities="org.lineageos.settings.ayn"
+            android:multiprocess="false"
+            android:grantUriPermissions="true"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
 
         <!-- BootCompletedReceiver -->
         <receiver
@@ -59,15 +72,15 @@
 
         <!-- CalibrationActivity -->
         <activity
-            android:name=".joystick.CalibrationActivity"
+            android:name=".calibration.CalibrationActivity"
             android:label="@string/calibration_title"
             android:exported="false"
             android:screenOrientation="sensorLandscape" />
 
-        <!-- LedSettingsActivity -->
+        <!-- RGBLightingSettingsActivity -->
         <activity
-            android:name=".led.LedSettingsActivity"
-            android:label="@string/led_settings_title"
+            android:name=".lights.RGBLightingSettingsActivity"
+            android:label="@string/gamepad_lights_rgb_lighting_title"
             android:exported="false" />
     </application>
 </manifest>

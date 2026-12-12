@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="ayn_panel_title">Igralni plošček</string>
+    <string name="ayn_panel_summary">Nadzorne tipke, umerjanje</string>
+    <string name="gamepad_controls_category_title">Nadzorne tipke</string>
+    <string name="gamepad_layout_title">Razporeditev</string>
+    <string name="gamepad_trigger_mode_title">Način sprožilca</string>
+    <string name="gamepad_digital_trigger_threshold_title">Digitalni prag sprožilca</string>
+    <string name="gamepad_ignore_mask_title">Prezri vnos</string>
+    <string name="gamepad_display_focus_title">Osredotočenost prikaza</string>
+    <string name="gamepad_remapping_title">Prerazporejanje</string>
+    <string name="gamepad_remapping_summary">Prilagodite dejanja gumbov</string>
+    <string name="gamepad_calibration_category_title">Umerjanje</string>
+    <string name="gamepad_joystick_calibration_title">Palice</string>
+    <string name="gamepad_joystick_calibration_summary">Umerite analogne palice</string>
+    <string name="gamepad_lights_category_title">Lučke</string>
+    <string name="gamepad_lights_rgb_lighting_title">RGB osvetlitev</string>
+    <string name="gamepad_lights_rgb_lighting_summary">Prilagodite RGB osvetlitev</string>
+    <string name="trigger_mode_both">Oba</string>
+    <string name="trigger_mode_analog">Analogni</string>
+    <string name="trigger_mode_digital">Digitalni</string>
+    <string name="digital_trigger_threshold_half_press">Pol pritiska</string>
+    <string name="digital_trigger_threshold_quarter_press">Četrt pritiska</string>
+    <string name="digital_trigger_threshold_three_quarters_press">Tri četrtine pritiska</string>
+    <string name="digital_trigger_threshold_full_press">Polni pritisk</string>
+    <string name="mappable_none">Brez</string>
+    <string name="mappable_assist">Pomočnik</string>
+    <string name="mappable_app_switch">Preklopi aplikacijo</string>
+    <string name="mappable_dnd">Ne moti</string>
+    <string name="mappable_brightness_down">Znižaj svetlost</string>
+    <string name="mappable_brightness_up">Zvišaj svetlost</string>
+    <string name="mappable_volume_down">Znižaj glasnost</string>
+    <string name="mappable_volume_up">Zvišaj glasnost</string>
+    <string name="mappable_screenshot">Zaslonska slika</string>
+    <string name="mappable_power">Napajanje</string>
+    <string name="ignore_mask_none">Brez</string>
+    <string name="ignore_mask_all">Vsi</string>
+    <string name="ignore_mask_buttons">Gumbi</string>
+    <string name="ignore_mask_triggers">Sprožilci</string>
+    <string name="ignore_mask_sticks">Palice</string>
+    <string name="ignore_mask_triggers_sticks">Sprožilci in palice</string>
+    <string name="gamepad_display_focus_free">Prost</string>
+    <string name="gamepad_display_focus_primary">Primarni</string>
+    <string name="gamepad_display_focus_secondary">Sekundarni</string>
+    <string name="calibration_title">Umerjanje palic</string>
+    <string name="calibration_intro_description">Ta čarovnik bo umeril vaše analogne palice:\n\n1. Sredina — pustite obe palici sproščeni\n2–3. Obseg — zasučite vsako palico v polnem krogu\n4–5. Mrtva točka — potegnite in spustite vsako palico nekajkrat.\n\nVsak korak napreduje, dokler ni zbranih dovolj podatkov.</string>
+    <string name="calibration_start">Začni</string>
+    <string name="calibration_cancel">Prekliči</string>
+    <string name="calibration_phase_center_title">Korak 1: Sredina</string>
+    <string name="calibration_phase_center_desc">Pustite obe palici na sredini in sproščeni. Naprej se bo pojavil, ko bodo branja stabilna.</string>
+    <string name="calibration_phase_range_left_title">Korak 2: Obseg leve palice</string>
+    <string name="calibration_phase_range_left_desc">Počasi sučite levo palico v polnih krogih, dosegajočih roba. Naprej se bo pojavil, ko bo zaznan zadosten obseg.</string>
+    <string name="calibration_phase_range_right_title">Korak 3: Obseg desne palice</string>
+    <string name="calibration_phase_range_right_desc">Počasi sučite desno palico v polnih krogih, dosegajočih roba. Naprej se bo pojavil, ko bo zaznan zadosten obseg.</string>
+    <string name="calibration_phase_deadzone_left_title">Korak 4: Mrtva točka leve palice</string>
+    <string name="calibration_phase_deadzone_left_desc">Potegnite levo palico do roba in jo spustite. Ponovite vsaj tri krat iz različnih smeri. Naprej se bo pojavil, ko bi zbranih dovolj podatkov.</string>
+    <string name="calibration_phase_deadzone_right_title">Korak 4: Mrtva točka desne palice</string>
+    <string name="calibration_phase_deadzone_right_desc">Potegnite desno palico do roba in jo spustite. Ponovite vsaj tri krat iz različnih smeri. Naprej se bo pojavil, ko bi zbranih dovolj podatkov.</string>
+    <string name="calibration_next">Naprej</string>
+    <string name="calibration_accept">Sprejmi</string>
+    <string name="calibration_retry">Poskusi znova</string>
+    <string name="calibration_test_title">Preizkusi umeritev</string>
+    <string name="calibration_test_desc">Primerjajte pred in potem. Umerjene palice bi se morale postaviti povsem na sredino in doseči vse robove.</string>
+    <string name="calibration_test_before">Pred (nedotaknjeno)</string>
+    <string name="calibration_test_after">Potem (umerjeno)</string>
+    <string name="lights_rgb_lighting_enable_summary">Uporabi RGB osvetlitev</string>
+    <string name="lights_rgb_mode_category_title">Način</string>
+    <string name="lights_rgb_mode_global">Globalno</string>
+    <string name="lights_rgb_mode_per_side">Po strani</string>
+    <string name="lights_rgb_mode_per_led">Po LED lučki</string>
+    <string name="lights_rgb_left_category_title">Levo</string>
+    <string name="lights_rgb_right_category_title">Desno</string>
+    <string name="lights_rgb_strip_title">Trak</string>
+    <string name="lights_rgb_stick_title">Palica</string>
+    <string name="lights_rgb_stick_led_title">LED lučka palice %d</string>
+    <string name="builtin_controller">Vgrajen igralni plošček</string>
+</resources>
