@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="ayn_panel_title">בקר משחק</string>
+    <string name="ayn_panel_summary">פקדים, כיול</string>
+    <string name="gamepad_controls_category_title">פקדים</string>
+    <string name="gamepad_layout_title">פריסה</string>
+    <string name="gamepad_trigger_mode_title">מצב טריגר</string>
+    <string name="gamepad_digital_trigger_threshold_title">סף הפעלה לטריגר דיגיטלי</string>
+    <string name="gamepad_ignore_mask_title">התעלמות מהקלט</string>
+    <string name="gamepad_remapping_title">מיפוי מחדש</string>
+    <string name="gamepad_remapping_summary">התאמה אישית של פעולות הלחצנים</string>
+    <string name="gamepad_calibration_category_title">כיול</string>
+    <string name="gamepad_joystick_calibration_title">ג\'ויסטיק</string>
+    <string name="gamepad_joystick_calibration_summary">כיול מוטות אנלוגיים</string>
+    <string name="gamepad_lights_category_title">תאורה</string>
+    <string name="gamepad_lights_rgb_lighting_title">תאורת RGB</string>
+    <string name="gamepad_lights_rgb_lighting_summary">כוונון תאורת RGB</string>
+    <string name="trigger_mode_both">שניהם</string>
+    <string name="trigger_mode_analog">אנלוגי</string>
+    <string name="trigger_mode_digital">דיגיטלי</string>
+    <string name="digital_trigger_threshold_half_press">חצי לחיצה</string>
+    <string name="digital_trigger_threshold_quarter_press">רבע לחיצה</string>
+    <string name="digital_trigger_threshold_three_quarters_press">שלשת רבעי לחיצה</string>
+    <string name="digital_trigger_threshold_full_press">לחיצה מלאה</string>
+    <string name="mappable_none">ללא</string>
+    <string name="mappable_assist">מסייע</string>
+    <string name="mappable_app_switch">החלפת יישומים</string>
+    <string name="mappable_dnd">לא להפריע</string>
+    <string name="mappable_brightness_down">הנמכת בהירות</string>
+    <string name="mappable_brightness_up">הגברת בהירות</string>
+    <string name="mappable_volume_down">הנמכת עוצמת קול</string>
+    <string name="mappable_volume_up">הגברת עוצמת קול</string>
+    <string name="mappable_screenshot">צילום מסך</string>
+    <string name="mappable_power">מקש הפעלה</string>
+    <string name="ignore_mask_none">ללא</string>
+    <string name="ignore_mask_all">הכל</string>
+    <string name="ignore_mask_buttons">מקשים</string>
+    <string name="ignore_mask_triggers">טריגרים</string>
+    <string name="ignore_mask_sticks">מוטות</string>
+    <string name="ignore_mask_triggers_sticks">מוטות וטריגרים</string>
+    <string name="calibration_title">כיול ג\'ויסטיק</string>
+    <string name="calibration_intro_description">אשף זה יכייל את המוטות האנלוגיים שלך. \n\n1. מירכוז - יש להשאיר את שני המוטות רפויים.\n2-‏3. טווח - לסובב כל מוט היגוי במעגלים שלמים\n4-‏5. אזור מת - למשוך ולשחרר כל מוט היגוי מספר פעמים\n\nהשלבים מתקדמים ככל שנאספים מספיק נתונים.</string>
+    <string name="calibration_start">התחלה</string>
+    <string name="calibration_cancel">ביטול</string>
+    <string name="calibration_phase_center_title">שלב 1: מירכוז</string>
+    <string name="calibration_phase_center_desc">יש להשאיר את שני המוטות רפויים במרכז. לחצן הבא יופיע כאשר הקריאות יתייצבו.</string>
+    <string name="calibration_phase_range_left_title">שלב 2: טווח התנועה של המוט השמאלי</string>
+    <string name="calibration_phase_range_left_desc">יש לסובב באיטיות את המוט השמאלי במעגלים שלמים, כולל כל הקצוות. כאשר יזוהה מספיק טווח יופיע לחצן הבא.</string>
+    <string name="calibration_phase_range_right_title">שלב 3: טווח התנועה של המוט הימני</string>
+    <string name="calibration_phase_range_right_desc">יש לסובב באיטיות את המוט הימני במעגלים שלמים, כולל כל הקצוות. כאשר יזוהה מספיק טווח יופיע לחצן הבא.</string>
+    <string name="calibration_phase_deadzone_left_title">צעד 4: אזור מת במוט השמאלי</string>
+    <string name="calibration_phase_deadzone_left_desc">יש למשוך את המוט השמאלי עד לקצה ולשחרר. נדרש לחזור על הפעולה לפחות 3 פעמים מכיוונים שונים. לאחר איסוף מספיק נתוני ייצוב, יופיע לחצן הבא.</string>
+    <string name="calibration_phase_deadzone_right_title">צעד 5: אזור מת במוט הימני</string>
+    <string name="calibration_phase_deadzone_right_desc">יש למשוך את המוט הימני עד לקצה ולשחרר. נדרש לחזור על הפעולה לפחות 3 פעמים מכיוונים שונים. לאחר איסוף מספיק נתוני ייצוב, יופיע לחצן הבא.</string>
+    <string name="calibration_next">הבא</string>
+    <string name="calibration_accept">הסכמה</string>
+    <string name="calibration_retry">ניסיון חוזר</string>
+    <string name="calibration_test_title">בדיקת כיול</string>
+    <string name="calibration_test_desc">השוואת לפני ואחרי. המוטות המכוילים אמורים להתמקד בקלות באמצע ולהגיע לכל הקצוות.</string>
+    <string name="calibration_test_before">לפני (גולמי)</string>
+    <string name="calibration_test_after">אחרי (מכויל)</string>
+    <string name="lights_rgb_lighting_enable_summary">שימוש בתאורת RBG</string>
+    <string name="lights_rgb_mode_category_title">מצב</string>
+    <string name="lights_rgb_mode_global">גלובלי</string>
+    <string name="lights_rgb_mode_per_side">לפי צד</string>
+    <string name="lights_rgb_mode_per_led">לפי נורת LED</string>
+    <string name="lights_rgb_left_category_title">שמאל</string>
+    <string name="lights_rgb_right_category_title">ימין</string>
+    <string name="lights_rgb_strip_title">רצועה</string>
+    <string name="lights_rgb_stick_title">מוט</string>
+    <string name="lights_rgb_stick_led_title">מוט LED %d</string>
+    <string name="builtin_controller">בקר מובנה</string>
+</resources>

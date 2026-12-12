@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="ayn_panel_title">Ceap cluiche</string>
+    <string name="ayn_panel_summary">Rialuithe, calabrú</string>
+    <string name="gamepad_controls_category_title">Rialuithe</string>
+    <string name="gamepad_layout_title">Leagan Amach</string>
+    <string name="gamepad_trigger_mode_title">Mód spreagtha</string>
+    <string name="gamepad_digital_trigger_threshold_title">Tairseach truicear digiteach</string>
+    <string name="gamepad_ignore_mask_title">Déan neamhaird den ionchur</string>
+    <string name="gamepad_display_focus_title">Fócas an taispeántais</string>
+    <string name="gamepad_remapping_title">Athmhapaiú</string>
+    <string name="gamepad_remapping_summary">Saincheap gníomhartha na gcnaipe</string>
+    <string name="gamepad_calibration_category_title">Calabrú</string>
+    <string name="gamepad_joystick_calibration_title">Luamháin stiúrtha</string>
+    <string name="gamepad_joystick_calibration_summary">Calabraigh bataí analógacha</string>
+    <string name="gamepad_lights_category_title">Soilse</string>
+    <string name="gamepad_lights_rgb_lighting_title">Soilsiú RGB</string>
+    <string name="gamepad_lights_rgb_lighting_summary">Saincheap an soilsiú RGB</string>
+    <string name="trigger_mode_both">An dá cheann</string>
+    <string name="trigger_mode_analog">Analógach</string>
+    <string name="trigger_mode_digital">Digiteach</string>
+    <string name="digital_trigger_threshold_half_press">Leathphreas</string>
+    <string name="digital_trigger_threshold_quarter_press">Preas ráithe</string>
+    <string name="digital_trigger_threshold_three_quarters_press">Trí cheathrú brúigh</string>
+    <string name="digital_trigger_threshold_full_press">Preas iomlán</string>
+    <string name="mappable_none">Dada</string>
+    <string name="mappable_assist">Cúntóir</string>
+    <string name="mappable_app_switch">Athrú aip</string>
+    <string name="mappable_dnd">Ná cuir isteach</string>
+    <string name="mappable_brightness_down">Gile síos</string>
+    <string name="mappable_brightness_up">Méadaigh an gile</string>
+    <string name="mappable_volume_down">Laghdaigh an toirt</string>
+    <string name="mappable_volume_up">Ardaigh an toirt</string>
+    <string name="mappable_screenshot">Seat scáileáin</string>
+    <string name="mappable_power">Cumhacht</string>
+    <string name="ignore_mask_none">Dada</string>
+    <string name="ignore_mask_all">Gach</string>
+    <string name="ignore_mask_buttons">Cnaipí</string>
+    <string name="ignore_mask_triggers">Spreagthóirí</string>
+    <string name="ignore_mask_sticks">Bataí</string>
+    <string name="ignore_mask_triggers_sticks">Spreagthóirí agus bataí</string>
+    <string name="gamepad_display_focus_free">Saor in aisce</string>
+    <string name="gamepad_display_focus_primary">Príomh</string>
+    <string name="gamepad_display_focus_secondary">Tánaisteach</string>
+    <string name="calibration_title">Calabrú luamhán stiúrtha</string>
+    <string name="calibration_intro_description">Déanfaidh an draoi seo do mhaide analógacha a chalabrú:\n\n1. Lár — fág an dá mhaide scíthe\n2–3. Raon — rothlaigh gach maide i gciorcail iomlána\n4–5. Crios marbh — tarraing agus scaoil gach maide arís agus arís eile\n\nTéann gach céim ar aghaidh nuair a bheidh dóthain sonraí bailithe.</string>
+    <string name="calibration_start">Tosaigh</string>
+    <string name="calibration_cancel">Cealaigh</string>
+    <string name="calibration_phase_center_title">Céim 1: Lár</string>
+    <string name="calibration_phase_center_desc">Fág an dá mhaide lárnaithe agus scíthe. Feicfear an chéad cheann eile nuair a bheidh na léamha cobhsaí.</string>
+    <string name="calibration_phase_range_left_title">Céim 2: Raon an luamháin chlé</string>
+    <string name="calibration_phase_range_left_desc">Rothlaigh an bata clé go mall i gciorcail iomlána, ag baint amach gach foirceann. Feicfear an chéad cheann eile nuair a bhraitear dóthain raoin.</string>
+    <string name="calibration_phase_range_right_title">Céim 3: Raon an luamháin dheis</string>
+    <string name="calibration_phase_range_right_desc">Rothlaigh an bata deas go mall i gciorcail iomlána, ag baint amach gach foirceann. Feicfear an chéad cheann eile nuair a bhraitear dóthain raoin.</string>
+    <string name="calibration_phase_deadzone_left_title">Céim 4: Crios marbh an luamháin chlé</string>
+    <string name="calibration_phase_deadzone_left_desc">Tarraing an bata clé go dtí an imeall agus scaoil saor é. Déan arís é seo trí huaire ar a laghad ó threonna difriúla. Feicfear an chéad cheann eile nuair a bheidh dóthain sonraí socraithe bailithe.</string>
+    <string name="calibration_phase_deadzone_right_title">Céim 5: Crios marbh an luamháin dheis</string>
+    <string name="calibration_phase_deadzone_right_desc">Tarraing an bata deas go dtí an imeall agus scaoil saor é. Déan arís é seo trí huaire ar a laghad ó threonna difriúla. Feicfear an chéad cheann eile nuair a bheidh dóthain sonraí socraithe bailithe.</string>
+    <string name="calibration_next">Ar Aghaidh</string>
+    <string name="calibration_accept">Glac leis</string>
+    <string name="calibration_retry">Déan iarracht eile</string>
+    <string name="calibration_test_title">Calabrú tástála</string>
+    <string name="calibration_test_desc">Déan comparáid idir roimh agus tar éis. Ba chóir go mbeadh lár glan ag na bataí calabraithe agus go sroichfidís gach imill.</string>
+    <string name="calibration_test_before">Roimh (amh)</string>
+    <string name="calibration_test_after">Tar éis (calabraithe)</string>
+    <string name="lights_rgb_lighting_enable_summary">Bain úsáid as soilsiú RGB</string>
+    <string name="lights_rgb_mode_category_title">Mód</string>
+    <string name="lights_rgb_mode_global">Domhanda</string>
+    <string name="lights_rgb_mode_per_side">In aghaidh an taobh</string>
+    <string name="lights_rgb_mode_per_led">In aghaidh an LED</string>
+    <string name="lights_rgb_left_category_title">Ar chlé</string>
+    <string name="lights_rgb_right_category_title">Ar dheis</string>
+    <string name="lights_rgb_strip_title">Stiall</string>
+    <string name="lights_rgb_stick_title">Bata</string>
+    <string name="lights_rgb_stick_led_title">Bata LED %d</string>
+    <string name="builtin_controller">Rialtóir ionsuite</string>
+</resources>

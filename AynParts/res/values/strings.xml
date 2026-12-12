@@ -5,95 +5,136 @@
 -->
 <resources>
     <!-- AynParts main -->
+    <string name="aynparts_app_name" translatable="false">AynParts</string>
     <string name="ayn_panel_title">Gamepad</string>
-    <string name="ayn_panel_summary">Buttons, layout, lighting, joystick calibration</string>
+    <string name="ayn_panel_summary">Controls, calibration</string>
 
-    <!-- Gamepad layout category -->
-    <string name="gamepad_buttons_category_title">Buttons</string>
+    <!-- Gamepad controls category -->
+    <string name="gamepad_controls_category_title">Controls</string>
     <string name="gamepad_layout_title">Layout</string>
     <string name="gamepad_trigger_mode_title">Trigger mode</string>
-    <string name="gamepad_mappable_0_title">M1</string>
-    <string name="gamepad_mappable_1_title">M2</string>
+    <string name="gamepad_digital_trigger_threshold_title">Digital trigger threshold</string>
+    <string name="gamepad_mappable_0_title" translatable="false">M1</string>
+    <string name="gamepad_mappable_1_title" translatable="false">M2</string>
+    <string name="gamepad_ignore_mask_title">Ignore input</string>
+    <string name="gamepad_display_focus_title">Display focus</string>
+    <string name="gamepad_remapping_title">Remapping</string>
+    <string name="gamepad_remapping_summary">Customize button actions</string>
+
+    <!-- Gamepad calibration category -->
+    <string name="gamepad_calibration_category_title">Calibration</string>
+    <string name="gamepad_joystick_calibration_title">Joysticks</string>
+    <string name="gamepad_joystick_calibration_summary">Calibrate analog sticks</string>
+    <string name="gamepad_trigger_calibration_title">Triggers</string>
+    <string name="gamepad_trigger_calibration_summary">Calibrate analog triggers</string>
+
+    <!-- Gamepad lights category -->
+    <string name="gamepad_lights_category_title">Lights</string>
+    <string name="gamepad_lights_rgb_lighting_title">RGB lighting</string>
+    <string name="gamepad_lights_rgb_lighting_summary">Customize the RGB lighting</string>
 
     <!-- Gamepad layout entries -->
-    <string name="layout_xbox">Xbox</string>
-    <string name="layout_nintendo">Nintendo</string>
+    <string name="layout_xbox" translatable="false">Xbox</string>
+    <string name="layout_nintendo" translatable="false">Nintendo</string>
 
     <!-- Gamepad trigger mode entries -->
-    <string name="trigger_mode_analog">Analog</string>
     <string name="trigger_mode_both">Both</string>
+    <string name="trigger_mode_analog">Analog</string>
     <string name="trigger_mode_digital">Digital</string>
+
+    <!-- Gamepad digital trigger threshold entries -->
+    <string name="digital_trigger_threshold_half_press">Half press</string>
+    <string name="digital_trigger_threshold_quarter_press">Quarter press</string>
+    <string name="digital_trigger_threshold_three_quarters_press">Three quarters press</string>
+    <string name="digital_trigger_threshold_full_press">Full press</string>
 
     <!-- Gamepad mappable entries -->
     <string name="mappable_none">None</string>
-    <string name="mappable_home">HOME</string>
-    <string name="mappable_select">SELECT</string>
-    <string name="mappable_start">START</string>
-    <string name="mappable_back">BACK</string>
-    <string name="mappable_a">A</string>
-    <string name="mappable_b">B</string>
-    <string name="mappable_x">X</string>
-    <string name="mappable_y">Y</string>
-    <string name="mappable_l1">L1</string>
-    <string name="mappable_l2">L2</string>
-    <string name="mappable_l3">L3</string>
-    <string name="mappable_r1">R1</string>
-    <string name="mappable_r2">R2</string>
-    <string name="mappable_r3">R3</string>
-    <string name="mappable_down">DOWN</string>
-    <string name="mappable_up">UP</string>
-    <string name="mappable_left">LEFT</string>
-    <string name="mappable_right">RIGHT</string>
+    <string name="mappable_home" translatable="false">HOME</string>
+    <string name="mappable_select" translatable="false">SELECT</string>
+    <string name="mappable_start" translatable="false">START</string>
+    <string name="mappable_back" translatable="false">BACK</string>
+    <string name="mappable_a" translatable="false">A</string>
+    <string name="mappable_b" translatable="false">B</string>
+    <string name="mappable_x" translatable="false">X</string>
+    <string name="mappable_y" translatable="false">Y</string>
+    <string name="mappable_l1" translatable="false">L1</string>
+    <string name="mappable_l2" translatable="false">L2</string>
+    <string name="mappable_l3" translatable="false">L3</string>
+    <string name="mappable_r1" translatable="false">R1</string>
+    <string name="mappable_r2" translatable="false">R2</string>
+    <string name="mappable_r3" translatable="false">R3</string>
+    <string name="mappable_down" translatable="false">DOWN</string>
+    <string name="mappable_up" translatable="false">UP</string>
+    <string name="mappable_left" translatable="false">LEFT</string>
+    <string name="mappable_right" translatable="false">RIGHT</string>
+    <string name="mappable_c" translatable="false">C</string>
+    <string name="mappable_z" translatable="false">Z</string>
+    <string name="mappable_mode" translatable="false">MODE</string>
+    <string name="mappable_assist">Assistant</string>
+    <string name="mappable_app_switch">App switch</string>
+    <string name="mappable_dnd">Do not disturb</string>
+    <string name="mappable_brightness_down">Brightness down</string>
+    <string name="mappable_brightness_up">Brightness up</string>
+    <string name="mappable_volume_down">Volume down</string>
+    <string name="mappable_volume_up">Volume up</string>
+    <string name="mappable_screenshot">Screenshot</string>
+    <string name="mappable_power">Power</string>
 
-    <!-- LED lights -->
-    <string name="lighting_category_title">Lighting</string>
-    <string name="led_lights_title">LED lights</string>
-    <string name="led_lights_summary">Set device light color and brightness</string>
-    <string name="led_settings_title">LED Lights</string>
-    <string name="led_target_title">Apply to</string>
-    <string name="led_target_left_side">Left side</string>
-    <string name="led_target_right_side">Right side</string>
-    <string name="led_target_all">All lights</string>
-    <string name="led_enabled">Device lighting</string>
-    <string name="led_enabled_summary">Controls all stick and strip LEDs</string>
-    <string name="led_strip_lights_enabled">Strip lights</string>
-    <string name="led_color_title">Color</string>
-    <string name="led_brightness">Brightness</string>
-    <string name="led_percent_value">%1$d%%</string>
-    <!-- Simple on/off layout (hardware without color or brightness control) -->
-    <string name="led_lights_simple_summary">Turn the side strip and stick lights on or off</string>
-    <string name="led_individual_lights_title">Lights</string>
-    <string name="led_left_strip">Left strip</string>
-    <string name="led_left_stick">Left stick</string>
-    <string name="led_right_strip">Right strip</string>
-    <string name="led_right_stick">Right stick</string>
-    <string name="led_error_missing">LED node is not available</string>
-    <string name="led_error_write">Could not write LED setting. Check node permissions.</string>
-    <string name="led_error_read">Could not read LED channel order.</string>
+    <!-- Gamepad ignore mask entries -->
+    <string name="ignore_mask_none">None</string>
+    <string name="ignore_mask_all">All</string>
+    <string name="ignore_mask_buttons">Buttons</string>
+    <string name="ignore_mask_triggers">Triggers</string>
+    <string name="ignore_mask_sticks">Sticks</string>
+    <string name="ignore_mask_triggers_sticks">Triggers and sticks</string>
 
-    <!-- Joystick calibration -->
-    <string name="joystick_category_title">Joystick</string>
-    <string name="joystick_calibration_title">Joystick calibration</string>
-    <string name="joystick_calibration_summary">Calibrate analog sticks</string>
-    <string name="calibration_title">Joystick Calibration</string>
+    <!-- Gamepad display focus entries -->
+    <string name="gamepad_display_focus_free">Free</string>
+    <string name="gamepad_display_focus_primary">Primary</string>
+    <string name="gamepad_display_focus_secondary">Secondary</string>
+
+    <!-- Gamepad joystick calibration activity -->
+    <string name="calibration_title">Joystick calibration</string>
     <string name="calibration_intro_description">This wizard will calibrate your analog sticks:\n\n1. Center — leave both sticks relaxed\n2–3. Range — rotate each stick in full circles\n4–5. Deadzone — pull and release each stick several times\n\nEach step advances once enough data is collected.</string>
+    <string name="calibration_trigger_title">Trigger calibration</string>
+    <string name="calibration_trigger_intro_description">This wizard will calibrate your analog triggers:\n\n1–2. Fully press and release each trigger\n\nEach step advances once enough data is collected.</string>
     <string name="calibration_start">Start</string>
     <string name="calibration_cancel">Cancel</string>
     <string name="calibration_phase_center_title">Step 1: Center</string>
     <string name="calibration_phase_center_desc">Leave both sticks centered and relaxed. Next will appear once readings are stable.</string>
-    <string name="calibration_phase_range_left_title">Step 2: Left Stick Range</string>
+    <string name="calibration_phase_range_left_title">Step 2: Left stick range</string>
     <string name="calibration_phase_range_left_desc">Slowly rotate the left stick in full circles, reaching all extremes. Next will appear once enough range is detected.</string>
-    <string name="calibration_phase_range_right_title">Step 3: Right Stick Range</string>
+    <string name="calibration_phase_range_right_title">Step 3: Right stick range</string>
     <string name="calibration_phase_range_right_desc">Slowly rotate the right stick in full circles, reaching all extremes. Next will appear once enough range is detected.</string>
-    <string name="calibration_phase_deadzone_left_title">Step 4: Left Stick Deadzone</string>
+    <string name="calibration_phase_deadzone_left_title">Step 4: Left stick deadzone</string>
     <string name="calibration_phase_deadzone_left_desc">Pull the left stick to the edge and release it. Repeat at least 3 times from different directions. Next will appear once enough settle data is collected.</string>
-    <string name="calibration_phase_deadzone_right_title">Step 5: Right Stick Deadzone</string>
+    <string name="calibration_phase_deadzone_right_title">Step 5: Right stick deadzone</string>
     <string name="calibration_phase_deadzone_right_desc">Pull the right stick to the edge and release it. Repeat at least 3 times from different directions. Next will appear once enough settle data is collected.</string>
+    <string name="calibration_phase_trigger_left_title">Step 1: Left trigger</string>
+    <string name="calibration_phase_trigger_left_desc">Fully press and release the left trigger.</string>
+    <string name="calibration_phase_trigger_right_title">Step 2: Right trigger</string>
+    <string name="calibration_phase_trigger_right_desc">Fully press and release the right trigger.</string>
     <string name="calibration_next">Next</string>
     <string name="calibration_accept">Accept</string>
     <string name="calibration_retry">Retry</string>
-    <string name="calibration_test_title">Test Calibration</string>
+    <string name="calibration_test_title">Test calibration</string>
     <string name="calibration_test_desc">Compare before and after. The calibrated sticks should center cleanly and reach all edges.</string>
     <string name="calibration_test_before">Before (raw)</string>
     <string name="calibration_test_after">After (calibrated)</string>
+
+    <!-- Lights -->
+    <string name="lights_rgb_lighting_enable_summary">Use RGB lighting</string>
+    <string name="lights_rgb_mode_category_title">Mode</string>
+    <string name="lights_rgb_mode_global">Global</string>
+    <string name="lights_rgb_mode_per_side">Per-side</string>
+    <string name="lights_rgb_mode_per_led">Per-LED</string>
+    <string name="lights_rgb_left_category_title">Left</string>
+    <string name="lights_rgb_right_category_title">Right</string>
+    <string name="lights_rgb_strip_title">Strip</string>
+    <string name="lights_rgb_stick_title">Stick</string>
+    <string name="lights_rgb_stick_led_title">Stick LED %d</string>
+
+    <!-- Built-in controller -->
+    <string name="builtin_controller">Built-in controller</string>
 </resources>
