@@ -1,1 +1,4 @@
 binder_call(system_server, glgps)
+
+# Kernel wakelock stats, debugfs is restricted
+dontaudit system_server debugfs_wakeup_sources:file read;
